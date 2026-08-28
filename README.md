@@ -198,7 +198,7 @@ void print_array(SortableContainerElement* sortable) {
     printf("Array (Size: %zu): [", size);
     
     for (size_t i = 0; i < size; i++) {
-        void* elem = sortable->get_elem(sortable->container, i);
+        Element* elem = sortable->get_elem(sortable->container, i);
         sortable->print_element(elem);
         
         if (i < size - 1) {
